@@ -70,3 +70,66 @@ Implemented 16 business tables:
 
 ### SQL Scripts
 All schema development scripts are stored in `database/scripts/`.
+
+-----------------------------------------------------------------------
+## Realistic Business Data Development
+
+**Status:** Completed
+
+In this phase, realistic business data was inserted into the NovaMart PostgreSQL database.
+
+### Data Development
+
+The following records were created:
+
+| Table | Records |
+|---|---:|
+| Customers | 20 |
+| Customer Addresses | 30 |
+| Product Categories | 5 |
+| Products | 30 |
+| Suppliers | 8 |
+| Supplier Products | 40 |
+| Warehouses | 3 |
+| Inventory | 60 |
+| Orders | 50 |
+| Order Items | 101 |
+| Payments | 50 |
+| Refunds | 5 |
+| Shipments | 28 |
+| Returns | 5 |
+| Reviews | 30 |
+
+Shipment tracking history was also populated with multiple tracking events.
+
+### Data Quality Validation
+
+The following checks were performed successfully:
+
+- Duplicate customer emails
+- Invalid product categories
+- Invalid customer and order relationships
+- Invalid order items
+- Negative inventory quantities
+- Invalid payment and refund relationships
+- Invalid shipment and return relationships
+- Invalid review ratings
+- Order total reconciliation
+- Payment amount reconciliation
+- Refund amount validation
+
+All executed validation queries returned zero invalid records.
+
+### Skills Practiced
+
+- PostgreSQL INSERT statements
+- INSERT INTO ... SELECT
+- CASE expressions
+- CROSS JOIN
+- NOT EXISTS
+- Aggregate functions
+- Foreign key relationships
+- Data validation and reconciliation
+- Git and GitHub version control
+
+**Result:** Realistic business data successfully populated and validated in the NovaMart database.
